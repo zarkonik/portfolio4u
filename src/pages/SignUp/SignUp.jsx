@@ -25,7 +25,7 @@ function SignUp() {
       const result = await signInWithPopup(auth, githubProvider);
       const userDoc = await getDoc(doc(db, "users", result.user.uid));
       if (userDoc.exists() && userDoc.data().username) {
-        navigate("/home");
+        navigate("/portfolio");
       } else {
         setPendingUser(result.user);
         setShowUsernameModal(true);
@@ -38,8 +38,10 @@ function SignUp() {
   const handleUsernameSubmit = async () => {
     if (!username.trim()) return;
     try {
-      await setDoc(doc(db, "users", pendingUser.uid), { username: username.trim() });
-      navigate("/home");
+      await setDoc(doc(db, "users", pendingUser.uid), {
+        username: username.trim(),
+      });
+      navigate("/portfolio");
     } catch (error) {
       console.error("Error saving username:", error.message);
     }

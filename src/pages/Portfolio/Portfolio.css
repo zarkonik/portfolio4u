@@ -1,0 +1,89 @@
+body {
+  background-color: #f7f8fc;
+}
+
+.coverImage {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #6466e9, #a78bfa);
+}
+
+.informationContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 0 20px 60px;
+}
+
+.fullName {
+  margin-top: 24px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a202c;
+}
+
+.jobTitle {
+  margin-top: 6px;
+  font-size: 16px;
+  color: #6466e9;
+  font-weight: 500;
+}
+
+.contactContainer {
+  margin-top: 16px;
+}
+
+.contactButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  background-color: #6466e9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contactButton:hover {
+  background-color: #4f51d0;
+}
+
+.bioLabel {
+  margin-top: 40px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a202c;
+  border-bottom: 2px solid #6466e9;
+  padding-bottom: 4px;
+}
+
+.bio {
+  margin-top: 16px;
+  font-size: 15px;
+  color: #4a5568;
+  line-height: 1.7;
+}
+
+.projectLabel {
+  margin-top: 48px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a202c;
+  border-bottom: 2px solid #6466e9;
+  padding-bottom: 4px;
+  width: 100%;
+}
+
+.projectsContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 16px;
+  margin-top: 8px;
+}
